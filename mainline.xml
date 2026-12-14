@@ -17,4 +17,7 @@
   <project path="kernel/mainline/configs" name="android_kernel_mainline_configs" groups="mainline" remote="Mainline" />
   <project path="device/mainline/common" name="android_device_mainline_common" groups="mainline" remote="Mainline" />
   <project path="vendor/mainline" name="android_vendor_mainline" groups="mainline" remote="Mainline" />
+
+  <!-- Tools -->
+  <project path="tools/selogger" name="android_tools_selogger" groups="mainline" remote="Mainline" />
 </manifest>
