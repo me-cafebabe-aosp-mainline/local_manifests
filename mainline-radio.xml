@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- Hardware components dependencies -->
+  <project path="external/mainline-hw-deps/dbus" name="android_external_dbus" groups="mainline,mainline_external" remote="Mainline" revision="lineage-24.0" />
+  <project path="external/mainline-hw-deps/ModemManager" name="android_external_ModemManager" groups="mainline,mainline_external" remote="Mainline" revision="lineage-24.0" />
+
+  <!-- mm-radio HAL -->
+  <project path="hardware/mainline/mm-radio" name="android_hardware_mainline_mm-radio" groups="mainline" remote="Mainline" revision="lineage-24.0" />
+</manifest>
