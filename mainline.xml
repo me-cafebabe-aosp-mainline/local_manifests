@@ -1,14 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <!-- AI agent resources -->
-  <project path="agents" name="android_agents" groups="mainline" remote="mainline" revision="master" >
+  <project path="agents" name="android_agents" groups="mainline" remote="Mainline" revision="master" >
     <linkfile src="AGENTS.md" dest="AGENTS.md" />
     <linkfile src="AGENTS.md" dest="CLAUDE.md" />
     <linkfile src="AGENTS.md" dest="GEMINI.md" />
 
     <linkfile src="skills" dest=".agents/skills" />
     <linkfile src="skills" dest=".claude/skills" />
-    <linkfile src="skills" dest=".github/skills" />
   </project>
 
   <!-- APPs -->
